@@ -97,23 +97,6 @@ filterButtons.forEach(function (button) {
   });
 });
 
-// ===== 7. Show / hide "Challenges & Solutions" =====
-const detailButtons = document.querySelectorAll(".details-button");
-
-detailButtons.forEach(function (button) {
-  button.addEventListener("click", function () {
-    const details = document.getElementById(button.dataset.target);
-    details.classList.toggle("open");
-
-    if (details.classList.contains("open")) {
-      button.textContent = "Hide Challenges";
-      button.setAttribute("aria-expanded", "true");
-    } else {
-      button.textContent = "Challenges & Solutions";
-      button.setAttribute("aria-expanded", "false");
-    }
-  });
-});
 
 // ===== 9. Back-to-top button =====
 const backToTop = document.getElementById("back-to-top");
