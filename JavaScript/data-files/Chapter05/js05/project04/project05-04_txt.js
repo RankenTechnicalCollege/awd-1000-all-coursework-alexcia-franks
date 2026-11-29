@@ -4,8 +4,8 @@
       Project 05-04
 
       Project to display footnotes in a popup window
-      Author: 
-      Date:   
+      Author: Alexcia Franks
+      Date:   11/23/2026
 
       Filename: project05-04.js
 */

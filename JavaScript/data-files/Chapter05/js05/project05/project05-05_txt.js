@@ -4,8 +4,8 @@
       Project 05-05
 
       Project to create a Concentration game with flipping tiles
-      Author: 
-      Date:   
+      Author: Alexcia Franks
+      Date:   11/24/2026
 
       Filename: project05-05.js
 */

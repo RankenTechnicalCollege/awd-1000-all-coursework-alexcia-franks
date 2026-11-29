@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Personal web portfolio of Alexcia Franks, junior web developer.">
+  <title>Alexcia Franks | Web Developer Portfolio</title>
+
+  <!-- Favicon (shows in the browser tab and bookmarks) -->
+  <link rel="icon" type="image/svg+xml" href="./images/favicon.svg">
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+
+  <!-- ===== Header & Navigation ===== -->
+  <header>
+    <nav class="container nav" aria-label="Main navigation">
+      <a href="#about" class="logo">
+        <img src="./images/favicon.svg" alt="">
+        Alexcia Franks
+      </a>
+      <button id="menu-button" class="menu-button" aria-expanded="false" aria-controls="nav-links">Menu</button>
+      <ul id="nav-links" class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#resume">Resume</a></li>
+        <li><a href="#coursework">Coursework</a></li>
+        <li><a href="#portfolio">Portfolio</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- ===== About Me ===== -->
+    <section id="about" class="hero">
+      <div class="container hero-grid">
+        <div>
+          <p id="greeting" class="greeting"></p>
+          <h1>Alexcia Franks</h1>
+          <p>
+            I&apos;m a junior web developer who loves turning ideas into clean, friendly websites.
+            I build with HTML, CSS, JavaScript, and Bootstrap, and I enjoy the moment when a
+            tricky bug finally makes sense.
+          </p>
+          <p>
+            Before coding, I worked in customer service, which taught me to listen carefully and
+            design with real people in mind. I&apos;m currently looking for an entry-level developer
+            role where I can keep learning and contribute to a supportive team.
+          </p>
+          <div class="hero-buttons">
+            <a href="#portfolio" class="btn">View My Work</a>
+            <a href="#contact" class="btn btn-outline">Get in Touch</a>
+          </div>
+          <div class="quick-facts">
+            <div class="fact"><strong>6+</strong><span>Projects built</span></div>
+            <div class="fact"><strong>5</strong><span>Courses completed</span></div>
+            <div class="fact"><strong>1</strong><span>Goal: keep growing</span></div>
+          </div>
+        </div>
+        <img class="profile-photo" src="./images/profile.png" alt="Portrait of Alexcia Franks smiling">
+      </div>
+    </section>
+
+    <!-- ===== Resume ===== -->
+    <section id="resume">
+      <div class="container">
+        <div class="resume-top">
+          <div>
+            <h2 class="section-title">Resume</h2>
+            <p class="section-subtitle" style="margin-bottom:0">Click a tab to explore my education, skills, and experience.</p>
+          </div>
+          <button id="download-resume" class="btn">Download Resume (PDF)</button>
+        </div>
+
+        <div class="tabs" role="tablist">
+          <button class="tab-button active" role="tab" aria-selected="true" data-tab="education">Education</button>
+          <button class="tab-button" role="tab" aria-selected="false" data-tab="skills">Skills</button>
+        </div>
+
+        <div class="card">
+          <div id="education" class="tab-panel active" role="tabpanel">
+            <div class="timeline-item">
+              <p class="timeline-date">August 20 – May 2028</p>
+              <h3>Associates in Technology</h3>
+              <p>Ranken Technical Technical College</p>
+              <ul>
+                <li>Courses in HTML, CSS, JavaScript, Bootstrap, and Git</li>
+                <li>Built a personal portfolio deployed on GitHub Pages</li>
+              </ul>
+            </div>
+            <div class="timeline-item">
+              <p class="timeline-date">2026</p>
+              <h3>Responsive Web Design Certification</h3>
+              <p>Ranken Technical College</p>
+              <ul>
+                <li>Completed 300+ hours of hands-on coding challenges</li>
+              </ul>
+            </div>
+          </div>
+
+          <div id="skills" class="tab-panel" role="tabpanel">
+            <div class="skills-grid">
+              <div>
+                <div class="skill">
+                  <div class="skill-label"><span>HTML</span><span>90%</span></div>
+                  <div class="skill-bar"><div class="skill-fill" data-level="90" style="--level:90%"></div></div>
+                </div>
+                <div class="skill">
+                  <div class="skill-label"><span>CSS</span><span>85%</span></div>
+                  <div class="skill-bar"><div class="skill-fill" data-level="85" style="--level:85%"></div></div>
+                </div>
+                <div class="skill">
+                  <div class="skill-label"><span>JavaScript</span><span>70%</span></div>
+                  <div class="skill-bar"><div class="skill-fill" data-level="70" style="--level:70%"></div></div>
+                </div>
+                <div class="skill">
+                  <div class="skill-label"><span>Bootstrap</span><span>75%</span></div>
+                  <div class="skill-bar"><div class="skill-fill" data-level="75" style="--level:75%"></div></div>
+                </div>
+              </div>
+              <div>
+                <h3 style="margin-bottom:12px">Tools</h3>
+                <ul class="tag-list" style="margin-bottom:24px">
+                  <li class="tag">Git &amp; GitHub</li>
+                  <li class="tag">VS Code</li>
+                  <li class="tag">Chrome DevTools</li>
+                  <li class="tag">GitHub Pages</li>
+                </ul>
+                <h3 style="margin-bottom:12px">Soft Skills</h3>
+                <ul class="tag-list">
+                  <li class="tag">Communication</li>
+                  <li class="tag">Problem solving</li>
+                  <li class="tag">Teamwork</li>
+                  <li class="tag">Time management</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+    </section>
+
+    <!-- ===== Coursework ===== -->
+    <section id="coursework" class="section-gray">
+      <div class="container">
+        <h2 class="section-title">Coursework</h2>
+        <p class="section-subtitle">Classes that shaped my skills, plus what I built in each one.</p>
+        <div class="course-grid">
+          <article class="card course">
+            <span class="course-code">AWD 1000</span>
+            <h3>HTML &amp; CSS Fundamentals</h3>
+            <p>Learned semantic HTML, the box model, Flexbox, and Grid. Built a multi-page recipe website.</p>
+            <a href="https://github.com/awd-1000-all-coursework-alexcia-franks/HTML_CSS/Homework/HTML_CH03_HW/recipe.html" target="_blank" rel="noopener">View repository →</a>
+          </article>
+          <article class="card course">
+            <span class="course-code">AWD 1000</span>
+            <h3>JavaScript Basics</h3>
+            <p>Variables, loops, functions, events, and the DOM. Created a quiz game and a tip calculator.</p>
+            <a href="https://github.com/awd-1000-all-coursework-alexcia-franks/JavaScript/data-files/Chapter05/js05/project04/project05-04.html" target="_blank" rel="noopener">View repository →</a>
+          </article>
+          <article class="card course">
+            <span class="course-code">AWD 1000</span>
+            <h3>Responsive Design with Bootstrap</h3>
+            <p>Used the Bootstrap grid and components to build mobile-friendly layouts that work on any screen.</p>
+            <a href="https://github.com/awd-1000-all-coursework-alexcia-franks/bootstrap/HandsOnTest/HOT-Bootstrap%20v5/index.html" target="_blank" rel="noopener">View repository →</a>
+          </article>
+      </div>
+    </section>
+
+    <!-- ===== Portfolio ===== -->
+    <section id="portfolio">
+      <div class="container">
+        <h2 class="section-title">Portfolio</h2>
+        <p class="section-subtitle">A few of my favorite projects. Filter by technology to explore.</p>
+
+        <div class="filters">
+          <button class="filter-button active" data-filter="all">All</button>
+          <button class="filter-button" data-filter="javascript">JavaScript</button>
+          <button class="filter-button" data-filter="bootstrap">Bootstrap</button>
+        </div>
+
+        <!-- Project 1 -->
+        <article class="project card" data-tech="javascript api">
+          <img src="images/Ch.8-Forms-HW.png" alt="Screenshot of the Weather Now app showing a forecast">
+          <div>
+            <h3>Ch.8 Forms HW</h3>
+            <p>Created a music survey</p>
+            <ul class="tag-list">
+              <li class="tag">HTML</li>
+              <li class="tag">CSS</li>
+            </ul>
+          </div>
+        </article>
+
+        <!-- Project 2 -->
+        <article class="project card" data-tech="javascript bootstrap">
+          <img src="images/CH.8-HW-Tables1.png" alt="Screenshot of the Task Tracker to-do list app">
+          <div>
+            <h3>Ch.8 Tables HW #1</h3>
+            <p>Created a table that categorized employees by name, e-mail, and years of service. </p>
+            <ul class="tag-list">
+              <li class="tag">HTML</li>
+              <li class="tag">CSS</li>
+            </ul>
+          </div>
+        </article>
+
+        <!-- Project 3 -->
+        <article class="project card" data-tech="javascript">
+          <img src="images/Ch.8-HW-Tables.png" alt="Screenshot of the JavaScript Quiz game with answer buttons">
+          <div>
+            <h3>Ch.8 Tables HW #2</h3>
+            <p>Created a table that organized employees by department, name, e-mail, and years of service.</p>
+            <ul class="tag-list">
+              <li class="tag">HTML</li>
+              <li class="tag">CSS</li>
+            </ul>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ===== Contact ===== -->
+    <section id="contact" class="section-gray">
+      <div class="container contact-grid">
+        <div>
+          <h2 class="section-title">Contact</h2>
+          <p class="section-subtitle" style="margin-bottom:0">I&apos;d love to hear about opportunities, projects, or just say hi.</p>
+          <ul class="contact-links">
+            <li>
+              <a href="https://www.linkedin.com/in/alexcia-franks-233aa9237" target="_blank" rel="noopener">
+                LinkedIn <span>linkedin.com/in/alexcia-franks-233aa9237</span>
+              </a>
+            </li>
+            <li>
+              <a href="mailto:alexcia_franks@insideranken.org">
+                Email <span>alexcia_franks@insideranken.org</span>
+              </a>
+            </li>
+          </ul>
+        </div>
+
+        <div class="card jotform-embed">
+          <iframe
+            id="JotFormIFrame-263321393946058"
+            title="Contact form"
+            src="https://form.jotform.com/263321393946058"
+            loading="lazy"
+            frameborder="0"
+            scrolling="yes"
+          ></iframe>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===== Footer ===== -->
+  <footer>
+    <div class="container">
+      <p>&copy; <span id="year"></span> All Rights Reserved. Created by: Alexcia Franks</p>
+  </footer>
+
+  <button id="back-to-top" class="back-to-top" aria-label="Back to top">↑</button>
+
+  <script src="./script.js"></script>
+</body>
+</html>
