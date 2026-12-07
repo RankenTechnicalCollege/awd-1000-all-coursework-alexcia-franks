@@ -1,0 +1,9 @@
+Part 1: Concept Check
+
+Question 1: What does the ? mean in an interface property and in a function parameter?
+
+Answer: In an interface, gpa?: number means the gpa property is optional, so an object is allowed to leave it out. In a function parameter, greeting?: string means the argument is optional, so the function can be called without passing it.
+
+Question 2: What is the difference between interface and type, and when would you choose one?
+
+Answer: Both describe the shape of data. An interface is built for object shapes and can be extended with extends, so I would use it for things like a Course. A type alias can describe anything, including unions such as string | number and function types, so I would use it for those cases.

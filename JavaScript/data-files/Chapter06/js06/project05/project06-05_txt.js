@@ -4,8 +4,8 @@
       Project 06-05
 
       Project to submit a registration form
-      Author: 
-      Date:   
+      Author: Alexcia Franks
+      Date:   12/02/2026
 
       Filename: project06-05.js
 */

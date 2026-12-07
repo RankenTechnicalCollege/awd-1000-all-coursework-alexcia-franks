@@ -4,8 +4,8 @@
       Project 06-04
 
       Project to turn a selection list into a selection of hypertext links
-      Author: 
-      Date:   
+      Author: Alexcia Franks
+      Date: 12/01/2026  
 
       Filename: project06-04.js
 */
