@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<!--  Student Name: Alexcia Franks
+      Date: 12/10/2026
+-->
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Challenge 3 - Upvote/Downvote</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  </head>
+  <body class="bg-light">
+    <main class="container py-5">
+      <div class="row justify-content-center">
+        <div class="col-12 col-md-8 col-lg-6">
+          <div class="card shadow-sm">
+            <div class="card-body p-4 text-center">
+              <h1 class="h3">Rate This Product</h1>
+              <p class="text-muted">Wireless Headphones</p>
+
+              <div class="d-flex justify-content-center gap-3 mb-4">
+                <button id="upvote-button" type="button" class="btn btn-success">
+                  <i class="bi bi-hand-thumbs-up" aria-hidden="true"></i> Upvote
+                </button>
+                <button id="downvote-button" type="button" class="btn btn-danger">
+                  <i class="bi bi-hand-thumbs-down" aria-hidden="true"></i> Downvote
+                </button>
+              </div>
+
+              <ul class="list-group text-start">
+                <li class="list-group-item d-flex justify-content-between">
+                  <span>Total Upvotes</span>
+                  <span id="upvote-count">0</span>
+                </li>
+                <li class="list-group-item d-flex justify-content-between">
+                  <span>Total Downvotes</span>
+                  <span id="downvote-count">0</span>
+                </li>
+                <li class="list-group-item d-flex justify-content-between">
+                  <span>Total score</span>
+                  <span id="score-total">0</span>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <script>
+      let upvotes = 0;
+      let downvotes = 0;
+
+      const upvoteButton = document.getElementById('upvote-button');
+      const downvoteButton = document.getElementById('downvote-button');
+      const upvoteCount = document.getElementById('upvote-count');
+      const downvoteCount = document.getElementById('downvote-count');
+      const scoreTotal = document.getElementById('score-total');
+
+      function updateDisplay() {
+        upvoteCount.textContent = upvotes;
+        downvoteCount.textContent = downvotes;
+        scoreTotal.textContent = upvotes - downvotes;
+      }
+
+      upvoteButton.addEventListener('click', function () {
+        upvotes += 1;
+        updateDisplay();
+      });
+
+      downvoteButton.addEventListener('click', function () {
+        downvotes += 1;
+        updateDisplay();
+      });
+    </script>
+  </body>
+</html>
