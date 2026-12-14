@@ -1,0 +1,5 @@
+Part 1: Concept Check
+
+1. In an interface, the ? after a property name means the property is optional, so an object may include it or leave it out. After a function parameter name, ? means the caller may omit that argument; inside the function its value can be undefined, so a default or fallback is often needed.
+
+2. An interface describes the shape of an object and can be extended or merged with another interface. A type alias can name object shapes too, and it can also describe unions, primitives, tuples, and function types. I would use an interface for object contracts that may be extended, and a type when I need a union or another type expression.

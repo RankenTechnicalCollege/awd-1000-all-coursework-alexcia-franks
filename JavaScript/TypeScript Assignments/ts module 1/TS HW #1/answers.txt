@@ -1,0 +1,16 @@
+Part 1: Concept Check
+
+1. Annotation vs. inference (8 pts)
+A type annotation is when you write the type yourself, like "let name: string = 'Sam'". Inference is when you leave out the type and TypeScript figures it out from the value, like "let name = 'Sam'", which it still treats as a string. I would use inference for simple variables that start with a value, and an annotation when a variable starts empty, when it is a function parameter, or when I want the type to be clear to other people.
+
+2. any vs. unknown (8 pts)
+A variable typed as any turns off type checking, so TypeScript allows any action on it and does not warn you if it is wrong. A variable typed as unknown can hold any value too, but TypeScript makes you check what it is (for example with typeof) before you use it. unknown is safer because it forces you to check the value first instead of hoping it is the right type.
+
+3. Compile time vs. runtime (8 pts)
+Compile time is when TypeScript checks your code before it runs, using the command npx tsc. Runtime is when the program is actually running. For example, "let age: number = 'twenty';" gets an error from TypeScript at compile time, before the program ever runs. Plain JavaScript would only find this problem while the program runs, possibly after a user has already hit it.
+
+4. Tuples vs. regular arrays (8 pts)
+A tuple is an array with a fixed length where each position has its own type, such as [string, number] meaning a name followed by an age. A regular array can be any length and every item must be the same type, such as number[]. Tuples are useful when the position of each value has a specific meaning.
+
+5. What "strict": true does (8 pts)
+"strict": true turns on a group of stricter checks in TypeScript, such as not allowing null where a string is expected and requiring types on function parameters. A real project should turn it on because it catches common bugs, like missing values or wrong types, while the code is being written instead of after users find them.

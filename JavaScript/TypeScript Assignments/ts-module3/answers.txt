@@ -1,0 +1,5 @@
+Part 1: Concept Check
+
+1. Narrowing is when TypeScript uses a check in the code to figure out which specific type a value has within a union. A typeof check such as typeof value === "string" lets TypeScript safely treat the value as a string in that branch, because the other union possibilities have been ruled out.
+
+2. A generic type parameter like <T> is a placeholder for a type that is chosen when a function is used. It lets one function work with different kinds of values while keeping the input and output types connected, so TypeScript can still check them correctly.

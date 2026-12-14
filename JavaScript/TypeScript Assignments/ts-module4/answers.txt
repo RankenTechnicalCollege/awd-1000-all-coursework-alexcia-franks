@@ -1,0 +1,3 @@
+Part 1: Concept Check
+
+1. TypeScript has three access modifiers: public, private, and protected. Public members can be accessed from anywhere, private members can only be accessed inside their class, and protected members can be accessed inside their class and its subclasses, but not from unrelated outside code.
