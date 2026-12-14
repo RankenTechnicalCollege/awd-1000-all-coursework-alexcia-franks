@@ -4,8 +4,8 @@
       Project 07-05
 
       Project to compare the distribution of word lengths between two authors
-      Author: 
-      Date:   
+      Author: Alexcia Franks
+      Date:  12/14/2026 
 
       Filename: project07-05.js
 */

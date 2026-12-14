@@ -4,8 +4,8 @@
       Project 07-02
 
       Project to deal cards from a shuffled poker deck
-      Author: 
-      Date:   
+      Author: Alexcia Franks
+      Date: 12/8/2026  
 
       Filename: project07-02.js
 */
@@ -27,9 +27,25 @@ let cards = document.querySelectorAll("div#hand span");
 let cardsLeft = document.getElementById("cardsLeft");
 let deck = [];
 
-document.getElementById("deal").onclick = function() {   
-   
+function newDeck() {
+   deck = deckStr.split(",").map(card => card.trim());
+   deck.sort(shuffle);
+}
 
+function shuffle(a, b) {
+   return 0.5 - Math.random();
+}
+
+document.getElementById("deal").onclick = function() {   
+   for (let i = 0; i < cards.length; i++) {
+      if (deck.length === 0) {
+         newDeck();
+      }
+
+      cards[i].textContent = deck.pop();
+   }
+
+   cardsLeft.textContent = deck.length;
 }
 
             
