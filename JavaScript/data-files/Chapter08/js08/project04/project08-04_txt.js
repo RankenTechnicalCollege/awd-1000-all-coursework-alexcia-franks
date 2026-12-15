@@ -4,8 +4,8 @@
       Project 08-04
 
       Retrieve Staff Data from a JSON File
-      Author: 
-      Date:   
+      Author: Alexcia Franks
+      Date:   12/15/2026
 
       Filename: project08-04.js
 */

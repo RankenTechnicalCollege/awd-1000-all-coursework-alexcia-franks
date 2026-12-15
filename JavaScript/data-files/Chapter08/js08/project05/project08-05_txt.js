@@ -4,8 +4,8 @@
       Project 08-05
 
       Interface to replay a chess game stored in a JSON file
-      Author: 
-      Date:   
+      Author: Alexcia Franks
+      Date:   12/15/2026
 
       Filename: project08-05.js
 */
