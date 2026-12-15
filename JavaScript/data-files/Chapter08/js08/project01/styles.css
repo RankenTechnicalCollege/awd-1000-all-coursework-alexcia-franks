@@ -42,9 +42,9 @@ footer, header, hgroup, menu, nav, section {
 
 body {
    line-height: 1;
-   width: 960px;
+   width: 100%;
    background: white;
-   margin: 0 auto;
+   margin: 20px 0 0;
    font-family: Verdana, Geneva, sans-serif; 
 }
 
@@ -57,50 +57,48 @@ header {
    background: #5472B2;
    width: 100%;
    color: #FFFFFF;
-   font-size: 48px;
+   font-size: 40px;
    text-align: center;
-   line-height: 1.5em;
+   line-height: 1.4;
    margin-bottom: 0;
 }
-
-
 
 /*-------------------- Project Styles ------------------*/
 
 section {
    background-color: #FFDB70;
    margin-top: 0;
-   padding-bottom: 20px;
-   user-select:none;
-   height: 340px;
+   height: 244px;
 }
 
 section h1 {
-   font-size: 2.8em;
+   font-size: 2.4em;
    text-align: center;
    margin: 0;
-   padding: 20px 0;
+   padding: 12px 0 16px;
 }
 
 div#timerClock {
    display: block;
    margin: 0 auto;
-   width: 300px;
+   width: 260px;
+   height: 175px;
    background-color: rgba(130, 130, 130, 0.9);
    text-align: center;
-   height: 200px;
    border: 10px outset gray;
 }
-input#minutesBox, input#secondsBox {
-   font-size: 3em;
+
+input#minutesBox,
+input#secondsBox {
    display: inline-block;
-   width: 90px;
-   text-align: right;
-   padding: 5px;
+   width: 82px;
+   height: 57px;
+   margin-top: 13px;
+   padding: 2px;
    background-color: black;
-   color:#F0F4B6;
-   margin-top: 20px;
-   
+   color: #F0F4B6;
+   font-size: 3em;
+   text-align: right;
 }
 
 span#separator {
@@ -109,17 +107,29 @@ span#separator {
    text-align: center;
 }
 
-span#minLabel, span#secLabel {
+span#minLabel,
+span#secLabel {
    display: inline-block;
-   margin: 5px 30px;
+   margin: 5px 25px;
    color: blue;
 }
 
 input#runPauseButton {
-   font-size: 1.2em;
    display: block;
-   width: 160px;
-   height: 35px;
-   margin: 10px auto;
+   width: 125px;
+   height: 27px;
+   margin: 8px auto;
+   font-size: 1em;
    cursor: pointer;
+}
+
+@media (max-width: 500px) {
+   body {
+      width: 94%;
+      margin-top: 12px;
+   }
+
+   header {
+      font-size: clamp(24px, 7vw, 40px);
+   }
 }

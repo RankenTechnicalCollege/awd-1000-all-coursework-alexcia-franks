@@ -4,8 +4,8 @@
       Project 08-02
 
       Project to add balls bouncing within a container
-      Author: 
-      Date:   
+      Author: Alexcia Franks
+      Date:   12/15/2026
 
       Filename: project08-02.js
 */

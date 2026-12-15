@@ -4,8 +4,8 @@
       Project 08-03
 
       Project to build a pizza using object oriented programming
-      Author: 
-      Date:   
+      Author: Alexcia Franks
+      Date:   12/15/2026
 
       Filename: project08-03.js
 */

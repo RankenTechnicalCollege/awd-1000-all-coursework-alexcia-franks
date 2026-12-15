@@ -4,8 +4,8 @@
       Project 08-01
 
       Project to create a timer object
-      Author: 
-      Date:   
+      Author: Alexcia Franks
+      Date:  12/15/2026 
 
       Filename: project08-01.js
 */
